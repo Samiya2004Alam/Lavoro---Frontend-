@@ -1,5 +1,6 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import DashboardLayout from './layout/DashboardLayout';
+import DashboardLayout from './Layout/DashboardLayout';
+
 import Dashboard from './pages/Dashboard';
 import Tasks from './pages/Tasks';
 import Login from './pages/Login'; // ✅ Add this
